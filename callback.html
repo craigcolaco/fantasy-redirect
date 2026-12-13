@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Returning to Fantasy Hoops</title>
+  <style>body{font-family:-apple-system,system-ui,sans-serif;padding:2rem;text-align:center}</style>
+</head>
+<body>
+  <p>Returning to Fantasy Hoops…</p>
+  <p><a id="open" href="#">Tap here if the app doesn't open</a></p>
+  <script>
+    // Yahoo redirects here with ?code=...&state=...; hand both to the app's URL scheme.
+    var target = "fantasyhoops://callback" + window.location.search;
+    document.getElementById("open").href = target;
+    window.location.replace(target);
+  </script>
+</body>
+</html>
